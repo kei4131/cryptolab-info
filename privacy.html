@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · 隐私权政策 — CryptoLab-Data</title>
+  <meta name="description" content="Privacy Policy for CryptoLab-Data personal research data archival and backup utility." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">CL</div>
+        <div>
+          <div class="brand-title">CryptoLab-Data</div>
+          <div class="brand-sub">Privacy Policy · 隐私权政策</div>
+        </div>
+      </div>
+      <nav>
+        <a href="./">首页 / Home</a>
+        <a href="./privacy.html" class="active">隐私权政策 / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">Last Updated / 更新日期: 2026-12-26</span>
+      <h1>隐私权政策 · Privacy Policy</h1>
+      <p class="lead">
+        本隐私权政策如实说明个人研究工具 <strong>CryptoLab-Data</strong>（通过本地桌面软件与开源工具 <code>rclone</code> 运行）如何访问、使用、存储及保护您授权的 Google Drive 数据。
+      </p>
+      <p class="lead bilingual-en">
+        This Privacy Policy accurately describes how the personal research utility <strong>CryptoLab-Data</strong> (operated via local desktop software and the open-source <code>rclone</code> client) accesses, uses, stores, and protects data in your authorized Google Drive account.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>1. 访问的 Google 权限与数据范围 · Google Data Accessed</h2>
+      <ul>
+        <li>本应用通过 Google OAuth 2.0 获取用户在 <code>rclone</code> 中显式授予的 Google Drive 访问权限（<code>drive</code> 权限范围），用于读写用户指定的个人研究归档目录（例如 <code>CryptoLab-Data/EventLab-LiveArchive/</code>）。</li>
+        <li>本应用<strong>不会</strong>访问您的 Gmail、Google Calendar、Google Contacts、Google Photos 或任何其他非 Google Drive 服务。</li>
+        <li>本应用仅在用户本机执行对目标归档目录的列表查询、不可变上传（<code>--immutable</code>）、清单校验与按需冷回读恢复。</li>
+      </ul>
+      <p class="bilingual-en">
+        This application uses Google OAuth 2.0 with the Google Drive scope explicitly authorized by the user in <code>rclone</code> solely to list, immutably upload, verify (SHA256 readback), and restore files inside user-configured research archive folders (such as <code>CryptoLab-Data/EventLab-LiveArchive/</code>). It does not access Gmail, Calendar, Contacts, Photos, or any other non-Drive Google services.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>2. 数据用途 · How Data Is Used</h2>
+      <ul>
+        <li>归档与备份用户本机生成的公开市场行情快照、盘口快照、时间校准记录、市场规则快照及数据质量清单。</li>
+        <li>执行上传后冷回读 SHA256 完整性校验，确保个人归档文件未损坏、未缺失。</li>
+        <li>在用户发起离线研究或恢复操作时，从用户自己的 Google Drive 下载历史归档文件。</li>
+      </ul>
+      <p class="bilingual-en">
+        Google Drive access is used exclusively to back up locally recorded public market snapshots, orderbook snapshots, clock calibration logs, market rule snapshots, and quality manifests; to verify file integrity via SHA256 cold readback; and to restore those archives when requested by the user.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>3. 数据存储与保留 · Data Storage &amp; Retention</h2>
+      <ul>
+        <li><strong>无远程自有服务器</strong>：本应用不运行任何远程托管后端服务器，不会将您的 Google Drive 文件、元数据或 OAuth 令牌上传至开发者或任何第三方服务器。</li>
+        <li><strong>本地凭据存储</strong>：OAuth 2.0 访问令牌与刷新令牌仅保存在用户本人计算机的本地 <code>rclone.conf</code> 配置文件中，受本机操作系统账户权限保护。</li>
+        <li><strong>云端文件归属</strong>：所有归档文件均直接存储在用户本人名下的 Google Drive 中，保留期限完全由用户自主控制。</li>
+      </ul>
+      <p class="bilingual-en">
+        <strong>No remote developer servers:</strong> This application operates no remote backend servers and never transmits your Google Drive files, metadata, or OAuth tokens to any developer-owned or third-party server. OAuth 2.0 tokens are stored solely on the user's own computer in the local <code>rclone.conf</code> file. All archived files remain exclusively in the user's own Google Drive under the user's retention control.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>4. 数据共享与披露 · Data Sharing &amp; Limited Use</h2>
+      <p>
+        本应用<strong>绝不</strong>向任何第三方出售、出租、交易或共享您的 Google 用户数据，亦不用于广告投放、用户画像或任何与个人研究数据归档无关的用途。本应用对通过 Google API 获取的信息的使用严格遵守
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>（包括 Limited Use 限制使用要求）。
+      </p>
+      <p class="bilingual-en">
+        This application never sells, rents, shares, or transfers Google user data to any third party, and never uses it for advertising, profiling, or any purpose outside personal research data archival. Use of information received from Google APIs adheres strictly to the Google API Services User Data Policy, including the Limited Use requirements.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>5. 撤销授权与删除数据 · Revoking Access &amp; Deleting Data</h2>
+      <ul>
+        <li><strong>撤销 Google 授权</strong>：您可随时访问 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 账号第三方访问权限页面</a>，选择 <strong>CryptoLab-Data</strong> 并点击移除访问权限。</li>
+        <li><strong>清除本地令牌</strong>：您可随时在本机运行 <code>rclone config disconnect gdrive:</code> 或 <code>rclone config delete gdrive:</code> 删除本地 OAuth 凭据。</li>
+        <li><strong>删除云端数据</strong>：您可随时直接登录 Google Drive 删除相关归档目录或任意文件，本应用无权阻止且不会保留任何远端副本。</li>
+      </ul>
+      <p class="bilingual-en">
+        You may revoke OAuth access at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>, remove local credentials via <code>rclone config disconnect gdrive:</code> or <code>rclone config delete gdrive:</code>, and delete any archived files directly from your Google Drive at any time.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>6. 政策更新与联系 · Policy Updates &amp; Contact</h2>
+      <p>
+        若本应用的数据处理方式或所需权限发生变更，本页面将同步更新并标注最新日期。如有疑问，请通过公开仓库联系维护者 <code>kei4131</code>：
+        <a href="https://github.com/kei4131/cryptolab-info" target="_blank" rel="noopener noreferrer">github.com/kei4131/cryptolab-info</a>。
+      </p>
+      <p class="bilingual-en">
+        If data handling practices or required scopes change, this page will be updated with a revised date. For questions, contact maintainer <code>kei4131</code> via <a href="https://github.com/kei4131/cryptolab-info" target="_blank" rel="noopener noreferrer">github.com/kei4131/cryptolab-info</a>.
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 CryptoLab-Data · cryptolab.keikkyy.top</span>
+      <a href="./">返回首页 / Back to Home</a>
+    </footer>
+  </div>
+</body>
+</html>

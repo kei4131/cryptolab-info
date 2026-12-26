@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CryptoLab-Data · Personal Research Data Archive</title>
+  <meta name="description" content="CryptoLab-Data is a personal desktop research data archival and backup utility using Google Drive via rclone." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">CL</div>
+        <div>
+          <div class="brand-title">CryptoLab-Data</div>
+          <div class="brand-sub">Personal Research Data Archival &amp; Backup · 个人研究数据归档与备份</div>
+        </div>
+      </div>
+      <nav>
+        <a href="./" class="active">首页 / Home</a>
+        <a href="./privacy.html">隐私权政策 / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">Personal Use Only · 仅限个人研究使用</span>
+      <h1>CryptoLab-Data</h1>
+      <p class="lead">
+        CryptoLab-Data 是一款面向个人研究者的本地桌面数据归档与备份工具，通过开源工具 <code>rclone</code> 将本机采集的市场时间序列与质量元数据安全归档至用户本人名下的 Google Drive。
+      </p>
+      <p class="lead bilingual-en">
+        CryptoLab-Data is a personal local desktop data archival and backup utility. It uses the open-source <code>rclone</code> client to archive locally collected market time-series snapshots and quality metadata into the user's own Google Drive account.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="./privacy.html">查看隐私权政策 / Read Privacy Policy</a>
+        <a class="btn btn-outline" href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">管理 Google 授权 / Manage Google Access</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>本地运行 · Local Execution</h2>
+        <p>数据采集、打包、SHA256 完整性校验与上传均在用户本机执行，不经过任何第三方中转服务器。</p>
+        <p class="bilingual-en">Collection, packaging, SHA256 integrity verification, and uploads run strictly on the user's local machine without any third-party relay servers.</p>
+      </div>
+      <div class="card">
+        <h2>不可变归档 · Immutable Backup</h2>
+        <p>使用 <code>rclone --immutable</code> 与校验清单进行冷回读核验，防止误覆盖个人历史归档文件。</p>
+        <p class="bilingual-en">Uses <code>rclone --immutable</code> uploads and manifest SHA256 readback checks to prevent accidental overwrites of historical archives.</p>
+      </div>
+      <div class="card">
+        <h2>数据自主权 · Full User Control</h2>
+        <p>所有文件均存储在用户自己的 Google Drive 中；用户可随时在 Google 账号中撤销授权或删除文件。</p>
+        <p class="bilingual-en">All files remain solely in the user's own Google Drive. Access can be revoked and files deleted at any time.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2>Google Drive API 使用说明 · Google Drive API Usage</h2>
+      <p>
+        本应用仅请求访问用户本人 Google Drive 所需的 OAuth 2.0 权限，用于上传、校验及恢复个人研究归档目录中的文件。本应用不提供面向公众的商业服务，不收集用户个人隐私数据，亦不与任何第三方共享数据。
+      </p>
+      <p class="bilingual-en">
+        This application requests Google Drive OAuth 2.0 access solely to upload, verify, and restore personal research archive files in the user's own Google Drive. It is not a public commercial service, collects no personal analytics, and shares no data with any third party.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>联系方式 · Contact</h2>
+      <p>
+        维护者 / Maintainer: <code>kei4131</code> · 公开信息仓库:
+        <a href="https://github.com/kei4131/cryptolab-info" target="_blank" rel="noopener noreferrer">github.com/kei4131/cryptolab-info</a>
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 CryptoLab-Data · cryptolab.keikkyy.top</span>
+      <a href="./privacy.html">隐私权政策 / Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
